@@ -2,7 +2,7 @@
 
 ## Problem
 To understand small sales data of a shop
-where the sales is more 
+Where the sales is more and which product sells more 
 
 ## What I Did
 - CSV data ko Python + Pandas se clean aur analyse kiya
