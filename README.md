@@ -1,7 +1,8 @@
 # Sales Data Analysis - Mini Project
 
 ## Problem
-Small shop ke sales data se samajhna tha - kaunsa product sabse zyada bik raha hai aur kahan se zyada sales aa rahi hai.
+To understand small sales data of a shop
+where the sales is more 
 
 ## What I Did
 - CSV data ko Python + Pandas se clean aur analyse kiya
